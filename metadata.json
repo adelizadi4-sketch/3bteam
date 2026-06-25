@@ -1,0 +1,6 @@
+{
+  "name": "سیستم جامع پخش برادران ۳",
+  "description": "نرم‌افزار یکپارچه مدیریت پخش، فروش، انبار و حسابداری ویژه شرکت پخش مواد غذایی برادران ۳",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
